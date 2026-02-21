@@ -104,3 +104,5 @@ contentstore.roblox.com
 ephemeralcounters.api.roblox.com
 followings.roblox.com
 gamepersistence.roblox.com
+discordstatus.com
+localizeapi.com
